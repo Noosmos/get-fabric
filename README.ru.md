@@ -21,6 +21,8 @@
 
 ## Посмотрите: Fabric за 70 секунд
 
+https://github.com/user-attachments/assets/1b61a81b-732c-464e-9337-a17a6bc9d69f
+
 Fabric рассказывает о себе: как он работает, с чего начать и что где запускается. Голос на английском, русские субтитры
 в кадре. [Смотреть видео](https://github.com/Noosmos/get-fabric/blob/main/media/fabric-onboarding.mp4) · субтитры: [русские](media/fabric-onboarding.ru.vtt), [английские](media/fabric-onboarding.en.vtt).
 Голос Fabric синтетический, записан заранее.

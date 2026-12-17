@@ -21,6 +21,8 @@ context and what it blocks. You answer once, and every agent reads it.
 
 ## Watch: Fabric in 70 seconds
 
+https://github.com/user-attachments/assets/1b61a81b-732c-464e-9337-a17a6bc9d69f
+
 Fabric introduces itself: how it works, how to start and what runs where. English voice, Russian subtitles on screen.
 [Play the video](https://github.com/Noosmos/get-fabric/blob/main/media/fabric-onboarding.mp4) · subtitles: [Russian](media/fabric-onboarding.ru.vtt), [English](media/fabric-onboarding.en.vtt). Fabric's
 voice is synthetic and recorded in advance.
