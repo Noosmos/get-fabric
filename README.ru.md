@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://fabric.noosmos.com/ru/"><img src="assets/fabric-hero.jpg" width="100%" alt="Fabric, CEO-агент: шлем из звёздного света с золотым алмазом в центре визора"></a>
+  <a href="https://github.com/Noosmos/get-fabric/blob/main/media/fabric-onboarding.mp4"><img src="media/fabric-video-poster.jpg" width="100%" alt="Fabric, CEO-агент: шлем из звёздного света с золотым алмазом в центре визора. Смотреть видео, 70 секунд"></a>
 </p>
 
 <h1 align="center">Fabric</h1>
@@ -19,7 +19,11 @@
 следит за сессиями, где эта работа делается, и хранит каждый выпуск. Каждое решение, для которого нужен человек,
 доходит до человека вместе с контекстом и тем, что оно держит. Вы отвечаете один раз, и ответ читает каждый агент.
 
-<!-- VIDEO -->
+## Посмотрите: Fabric за 70 секунд
+
+Fabric рассказывает о себе: как он работает, с чего начать и что где запускается. Голос на английском, русские субтитры
+в кадре. [Смотреть видео](https://github.com/Noosmos/get-fabric/blob/main/media/fabric-onboarding.mp4) · субтитры: [русские](media/fabric-onboarding.ru.vtt), [английские](media/fabric-onboarding.en.vtt).
+Голос Fabric синтетический, записан заранее.
 
 ## Что вы получаете
 
